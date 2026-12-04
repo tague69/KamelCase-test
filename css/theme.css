@@ -44,3 +44,11 @@ section.frise { display: block; border-top: 0; overflow: visible; }
 /* Pages de texte simples */
 body > section, body > p, body > ul { max-width: 60rem; margin-inline: auto; padding: .5rem 1rem; }
 body > section { background: var(--nuit2); border: 1px solid rgba(244, 211, 94, .55); border-radius: 14px; margin-block: 1.5rem; }
+
+/* Textes centrés sur toutes les sous-pages */
+body:not(.high-contrast):not(.secret-mode) { text-align: center; }
+body :is(h1, h2, h3, h4, p, li, label, .oeuvre, .salle, .frise-periode) { text-align: center; }
+body ul, body ol:not(.frise) { list-style-position: inside; padding-inline-start: 0; }
+body nav:not(.galerie) { justify-content: center; }
+body .hero p { margin-inline: auto; }
+body .retour-musee { display: inline-block; }

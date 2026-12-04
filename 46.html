@@ -1,36 +1,91 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="fr">
 <head>
-<meta name="robots" content="noindex">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Musée nuit de l'informatique</title>
-    <link rel="stylesheet" href="./style.css">
-    <src></src>
+  <meta name="robots" content="noindex">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Collections insolites | Kamel Museum</title>
+  <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/insolites.css">
+  <link rel="stylesheet" href="css/transitions.css">
+  <script src="insolites.js" defer></script>
+  <link rel="stylesheet" href="css/vice-city.css">
 </head>
+<body class="page-insolites">
+  <header>
+    <p><a href="celia.html">← Retour à la galerie</a></p>
+    <h1>Collections insolites</h1>
+    <p>Huit objets rapportés du futur, avant que leur souvenir ne s'efface.</p>
+    <div class="filtres" role="group" aria-label="Filtrer la collection">
+      <button type="button" data-filtre="tout" aria-pressed="true">Tout</button>
+      <button type="button" data-filtre="sport" aria-pressed="false">Sport</button>
+      <button type="button" data-filtre="monde" aria-pressed="false">Monde</button>
+      <button type="button" data-filtre="sante" aria-pressed="false">Santé et espace</button>
+      <button type="button" data-filtre="bonne" aria-pressed="false">Bonnes nouvelles</button>
+    </div>
+    <p id="resultat" role="status">8 objets exposés</p>
+  </header>
 
-<body>
-    <p><a href="index.html">Retour au musée</a></p>
-    <section>
-        <strong>
-            <h1>Que s'est t-il passé après 2026 ? </h1>
-        </strong>
-        <ul>
-            <h3>
-                <li><a href="Sportif.html">Sportif</a></li>
-                <li><a href="Géopolitique.html">Géopolitique</a></li>
-                <li><a href="Pandemie.html">Pandemie</a></li>
-                <li><a href="Bonnes-nouvelles.html">Bonnes nouvelles</a></li>
-            </h3>
-        </ul>
-    </section>
-
-
-
-
-
+  <main class="vitrines">
+    <article class="vitrine" data-categorie="sport">
+      <span class="icone" aria-hidden="true">🚲</span>
+      <p class="annee">2027</p>
+      <h2>Le vélo-réacteur</h2>
+      <p>Un vélo qui se pilote avec un casque virtuel et éclaire le stade en pédalant.</p>
+      <details><summary>Lire l'histoire</summary><p>Lors de la première course, le vainqueur a produit assez d'électricité pour offrir la retransmission à tout son village.</p></details>
+    </article>
+    <article class="vitrine" data-categorie="sport">
+      <span class="icone" aria-hidden="true">♟️</span>
+      <p class="annee">2035</p>
+      <h2>L'échiquier quantique</h2>
+      <p>Chaque pièce peut occuper deux cases tant que personne ne la regarde.</p>
+      <details><summary>Lire l'histoire</summary><p>La plus longue partie dure encore : les deux joueuses refusent d'ouvrir les yeux en premier.</p></details>
+    </article>
+    <article class="vitrine" data-categorie="monde">
+      <span class="icone" aria-hidden="true">🕊️</span>
+      <p class="annee">2037</p>
+      <h2>La table des traducteurs</h2>
+      <p>Une table ronde qui traduit les paroles et signale les malentendus.</p>
+      <details><summary>Lire l'histoire</summary><p>Une crise entre deux pays imaginaires s'est terminée quand la table a expliqué qu'une menace était en réalité une recette de soupe.</p></details>
+    </article>
+    <article class="vitrine" data-categorie="monde">
+      <span class="icone" aria-hidden="true">🏺</span>
+      <p class="annee">2032</p>
+      <h2>La boussole des anciens</h2>
+      <p>Inspirée de savoirs oubliés, elle indique le lieu calme le plus proche, sans aucune onde.</p>
+      <details><summary>Lire l'histoire</summary><p>Les premiers explorateurs qui l'ont suivie ont trouvé une clairière, puis ont décidé d'y faire la sieste.</p></details>
+    </article>
+    <article class="vitrine" data-categorie="sante">
+      <span class="icone" aria-hidden="true">☄️</span>
+      <p class="annee">2027</p>
+      <h2>L'éclat de météorite</h2>
+      <p>Un fragment d'une matière inconnue, tombé après avoir percuté un satellite.</p>
+      <details><summary>Lire l'histoire</summary><p>Les scientifiques ne savent toujours pas pourquoi il ronronne quand on lui parle.</p></details>
+    </article>
+    <article class="vitrine" data-categorie="sante">
+      <span class="icone" aria-hidden="true">🧼</span>
+      <p class="annee">2029</p>
+      <h2>Le savon sentinelle</h2>
+      <p>Il change de couleur quand les mains sont vraiment propres.</p>
+      <details><summary>Lire l'histoire</summary><p>Dans les écoles, les enfants ont inventé des concours pour obtenir le plus beau violet.</p></details>
+    </article>
+    <article class="vitrine" data-categorie="bonne">
+      <span class="icone" aria-hidden="true">🌳</span>
+      <p class="annee">2040</p>
+      <h2>La graine de retour aux sources</h2>
+      <p>Une graine qui fait pousser un coin d'ombre en une seule saison.</p>
+      <details><summary>Lire l'histoire</summary><p>Un quartier entier a remplacé son parking par un verger où chacun cueille son dessert.</p></details>
+    </article>
+    <article class="vitrine" data-categorie="bonne">
+      <span class="icone" aria-hidden="true">💭</span>
+      <p class="annee">2044</p>
+      <h2>Le projecteur de souvenirs</h2>
+      <p>Il rejoue un souvenir heureux, seulement avec l'accord de la personne.</p>
+      <details><summary>Lire l'histoire</summary><p>Sa première utilisation a permis à un grand-père de montrer à sa famille le jour où il a appris à nager.</p></details>
+    </article>
+  </main>
+<button id="mode-base" class="mode-base" type="button" hidden>Revenir aux couleurs de base</button>
+<script src="vice-city.js" defer></script>
 </body>
-
 </html>

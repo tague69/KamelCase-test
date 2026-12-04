@@ -82,5 +82,12 @@ document.addEventListener("click", (event) => {
   poserQuestion(bouton.dataset.restaurer);
 }, true);
 
-window.addEventListener("hashchange", () => setTimeout(majFloutage));
+window.addEventListener("hashchange", () => setTimeout(() => {
+  majFloutage();
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  main.animate(
+    [{ opacity: 0, transform: "translateY(12px)" }, { opacity: 1, transform: "none" }],
+    { duration: 400, easing: "ease" }
+  );
+}));
 majCompteur();

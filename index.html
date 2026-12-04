@@ -8,23 +8,31 @@
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="css/interactif.css">
 <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/transitions.css">
+  <link rel="stylesheet" href="css/diapos.css">
+  <link rel="stylesheet" href="css/vice-city.css">
 </head>
 <body>
 <a class="skip" href="#main">Aller au contenu</a>
 <header>
+  <p><a class="retour-accueil" href="celia.html">⌂ Retour à l'accueil</a></p>
   <h1><a href="#accueil">Le Musée kamelCase</a></h1>
   <nav id="nav" aria-label="Salles du musée"></nav>
-  <nav aria-label="Autres pages du musée" style="margin-top:.75rem">
-    <a href="celia.html">Galerie de Celia</a>
+</header>
+<main id="main" tabindex="-1"></main>
+<footer>
+  <nav class="liens-pied" aria-label="Autres pages du musée">
     <a href="visites.html">Visites guidées</a>
     <a href="frise.html">Frise par époques</a>
     <a href="accueil-jules.html">Accueil illustré</a>
-    <a href="46.html">Après 2026</a>
+    <a href="46.html">Collections insolites</a>
   </nav>
-</header>
-<main id="main" tabindex="-1"></main>
-<footer>La Nuit de l'Info 2026, 20e édition. Les souvenirs s'effacent : restaurez-les.</footer>
+  <p>La Nuit de l'Info 2026, 20e édition. Les souvenirs s'effacent : restaurez-les.</p>
+</footer>
 <script src="app.js"></script>
 <script src="interactif.js"></script>
+<script src="diapos.js"></script>
+<button id="mode-base" class="mode-base" type="button" hidden>Revenir aux couleurs de base</button>
+<script src="vice-city.js" defer></script>
 </body>
 </html>

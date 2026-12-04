@@ -1,0 +1,39 @@
+/* Bouton de retour à l'accueil */
+body .retour-accueil { display: inline-block; padding: .45rem 1.1rem; border: 1px solid var(--jaune-lune); border-radius: 2rem; background: var(--nuit2); text-decoration: none; transition: transform .2s ease; }
+body .retour-accueil:hover { transform: translateX(-4px); }
+
+/* Une œuvre à la fois */
+body .oeuvres[data-diapos] { display: block; max-width: 34rem; margin: 1.5rem auto 0; }
+body .oeuvres[data-diapos] > .oeuvre { padding: 1.5rem 1.75rem; border: 1px solid rgba(244, 211, 94, .45); border-radius: 18px; box-shadow: 0 14px 34px rgba(0, 0, 0, .45); animation: glisse .35s ease; }
+body .oeuvre[hidden], body .salle[hidden] { display: none; }
+@keyframes glisse { from { opacity: 0; translate: 24px 0; } }
+
+.commandes { display: flex; justify-content: center; align-items: center; gap: .6rem; margin-top: 1rem; }
+body .commandes button.fleche { width: 2.75rem; height: 2.75rem; padding: 0; border-radius: 50%; }
+body .commandes button.point { width: .85rem; height: .85rem; padding: 0; border: 1px solid var(--jaune-lune); border-radius: 50%; background: transparent; }
+body .commandes button.point[aria-current="true"] { background: var(--jaune-lune); }
+
+.salle-suivante { margin-top: 2rem; }
+
+/* Visites guidées : onglets à la place des grands blocs */
+.onglets-salles { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
+body .onglets-salles button.onglet { border: 1px solid var(--jaune-lune); border-radius: 2rem; padding: .35rem .9rem; background: var(--nuit2); color: var(--creme); }
+body .onglets-salles button.onglet[aria-pressed="true"] { background: var(--jaune-lune); color: #000; }
+body.page-visites #salles { display: block; }
+body.page-visites:not(.high-contrast):not(.secret-mode) #salles .salle { max-width: 38rem; margin: 1.5rem auto; padding: 0; border: 0; background: transparent; box-shadow: none; }
+body.page-visites .oeuvres[data-diapos] > .oeuvre { background: var(--nuit2); }
+.etat-chargement.discret { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+/* Accueil du musée : la frise en petites étiquettes, sans barre de défilement */
+body #main .frise { flex-wrap: wrap; justify-content: center; gap: .6rem; overflow: visible; border-top: 0; }
+body #main .frise li { min-width: 0; padding: .4rem .9rem; border: 1px solid rgba(244, 211, 94, .45); border-radius: 2rem; background: var(--nuit2); font-size: .9rem; }
+body #main .frise li br { display: none; }
+body #main .frise li b { margin-right: .4rem; }
+
+/* En-tête et pied de page plus légers */
+.liens-pied { display: flex; justify-content: center; flex-wrap: wrap; gap: 1rem; font-size: .9rem; }
+body footer { text-align: center; padding: 1rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  body .oeuvres[data-diapos] > .oeuvre { animation: none; }
+}
