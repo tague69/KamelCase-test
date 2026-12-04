@@ -1,0 +1,46 @@
+/* Couleurs et fond de l'accueil de Celia (celia.css) pour toutes les sous-pages.
+   Les modes "contraste élevé" et "secret" gardent leurs propres couleurs. */
+:root {
+  --bleu-nuit: #1d2e5e; --jaune-lune: #F4D35E; --creme: #FAF9F6;
+  --nuit: #1d2e5e; --nuit2: rgba(29, 46, 94, .9); --lune: #F4D35E; --texte: #FAF9F6; --lien: #F4D35E;
+}
+
+html { min-height: 100%; background: #0b132b; }
+
+body:not(.high-contrast):not(.secret-mode) {
+  min-height: 100vh;
+  color: var(--creme);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.6;
+  background: linear-gradient(rgba(11, 19, 43, .8), rgba(11, 19, 43, .8)),
+              url("../imagesmusee.png") center / cover fixed no-repeat;
+}
+body:not(.high-contrast):not(.secret-mode) a:not(.fiche):not([aria-current]) { color: var(--lien); }
+body:not(.high-contrast):not(.secret-mode) nav:not(.galerie) a:not([aria-current]) { background: var(--nuit2); color: var(--creme); }
+body:not(.high-contrast):not(.secret-mode) :is(h1, h2, h3, .annee, h1 a) { color: var(--jaune-lune); }
+body:not(.high-contrast):not(.secret-mode) .arc-title text { fill: var(--jaune-lune); }
+body:not(.high-contrast):not(.secret-mode) :is(.salle, .oeuvre, .frise-periode, .selection-json, .accessibility-tools summary, .accessibility-tools__panel) {
+  background: var(--nuit2);
+  color: var(--creme);
+  border-color: rgba(244, 211, 94, .55);
+}
+body:not(.high-contrast):not(.secret-mode) :is(.oeuvre p, .anecdote, .intro-salle, .visites-entete p, .etat-chargement) { color: var(--creme); }
+/* Cartes façon photos épinglées, comme sur l'accueil */
+body:not(.high-contrast):not(.secret-mode) .fiche {
+  background: radial-gradient(circle, #f6ecc9 55%, #e2cfa1 100%);
+  color: #2c1e12;
+  border-color: #cbb482;
+}
+body:not(.high-contrast):not(.secret-mode) .fiche h2 { color: #2c1e12; }
+body:not(.high-contrast):not(.secret-mode) button { background: var(--jaune-lune); color: #000; }
+.question { background: var(--bleu-nuit); color: var(--creme); border: 1px solid var(--jaune-lune); }
+:focus-visible { outline: 3px solid var(--jaune-lune); outline-offset: 3px; }
+
+/* La frise par époques ne doit pas hériter de la frise horizontale du musée */
+section.frise { display: block; border-top: 0; overflow: visible; }
+.frise-ligne { border-left-color: var(--jaune-lune); }
+.frise-point { border-color: var(--creme); }
+
+/* Pages de texte simples */
+body > section, body > p, body > ul { max-width: 60rem; margin-inline: auto; padding: .5rem 1rem; }
+body > section { background: var(--nuit2); border: 1px solid rgba(244, 211, 94, .55); border-radius: 14px; margin-block: 1.5rem; }
