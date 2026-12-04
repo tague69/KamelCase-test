@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta name="robots" content="noindex">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visites guidées | Kamel Museum</title>
+  <link rel="stylesheet" href="./affichage.css">
+  <script src="./vice-city.js" defer></script>
+  <script src="./visites.js" defer></script>
+  <script src="diapos.js" defer></script>
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/transitions.css">
+  <link rel="stylesheet" href="css/diapos.css">
+</head>
+<body class="page-visites">
+  <button id="mode-base" class="mode-base" type="button" hidden>
+    Revenir aux couleurs de base
+  </button>
+  <details class="accessibility-tools">
+    <summary>Accessibilité</summary>
+    <div class="accessibility-tools__panel">
+      <div class="font-size-setting">
+        <label for="font-size">Taille du texte</label>
+        <div class="font-size-setting__control">
+          <input id="font-size" type="range" min="80" max="180" step="10" value="100" aria-describedby="font-size-value">
+          <output id="font-size-value" for="font-size" aria-live="polite">100%</output>
+        </div>
+      </div>
+      <label class="accessibility-check">
+        <input id="dyslexia-font" type="checkbox">
+        Police dyslexie (police système lisible)
+      </label>
+      <label class="accessibility-check">
+        <input id="high-contrast" type="checkbox">
+        Contraste élevé
+      </label>
+    </div>
+  </details>
+  <header class="visites-entete">
+    <a class="retour-accueil" href="celia.html">⌂ Retour à l'accueil</a>
+    <h1>Visites guidées</h1>
+    <p>Explorez les salles et leurs œuvres marquantes.</p>
+  </header>
+
+  <main class="visites-main">
+    <p id="etat-chargement" class="etat-chargement" role="status" aria-live="polite">
+      Chargement des visites guidées…
+    </p>
+    <div id="selection-json" class="selection-json" hidden>
+      <p id="aide-json">
+        Le navigateur bloque le chargement automatique depuis un fichier local.
+        Choisis data.json ci-dessous, ou ouvre le site avec Live Server.
+      </p>
+      <label for="fichier-json">Choisir le fichier data.json</label>
+      <input id="fichier-json" type="file" accept=".json,application/json" aria-describedby="aide-json">
+    </div>
+    <div id="salles" class="salles-grid"></div>
+  </main>
+</body>
+</html>

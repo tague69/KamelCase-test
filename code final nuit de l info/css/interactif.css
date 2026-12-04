@@ -1,0 +1,3 @@
+.barre-memoire { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; justify-content: center; }
+.question { max-width: 90vw; padding: 1.5rem; border-radius: 8px; }
+.question button { margin: 0.25rem; }

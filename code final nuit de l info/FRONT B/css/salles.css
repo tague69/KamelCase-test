@@ -1,0 +1,76 @@
+
+    .frise {
+        padding: 30px;
+        color: white;
+    }
+
+    .frise h2 {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .frise-periode {
+        background-color: #24243a;
+        border-left: 5px solid #8b5cf6;
+        padding: 20px;
+        margin: 15px 0;
+        border-radius: 10px;
+    }
+
+    .frise-periode h3 {
+        color: #a78bfa;
+        margin-top: 0;
+    }
+    .salles {
+        padding: 30px;
+        color: white;
+    }
+
+    .salles h2 {
+        text-align: center;
+        margin-bottom: 25px;
+    }
+
+    .oeuvres {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 20px;
+    }
+
+    .oeuvre {
+        background-color: #24243a;
+        padding: 20px;
+        border-radius: 10px;
+        border: 1px solid #8b5cf6;
+    }
+
+    .oeuvre h3 {
+        color: #a78bfa;
+    }
+
+.frise-ligne {
+    position: relative;
+    margin: 30px auto;
+    max-width: 700px;
+    padding-left: 30px;
+    border-left: 4px solid #8b5cf6;
+}
+
+.frise-periode {
+    position: relative;
+    margin-bottom: 35px;
+    padding: 20px;
+    background-color: #24243a;
+    border-radius: 10px;
+}
+
+.frise-point {
+    position: absolute;
+    left: -42px;
+    top: 25px;
+    width: 20px;
+    height: 20px;
+    background-color: #a78bfa;
+    border: 3px solid white;
+    border-radius: 50%;
+}

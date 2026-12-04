@@ -1,0 +1,158 @@
+:root {
+  --bleu-nuit: #1d2e5e;   
+  --jaune-lune: #F4D35E;
+  --creme: #FAF9F6;     
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-bottom: 15px;
+  box-sizing: border-box;
+  color: var(--creme);
+  background-image: 
+    linear-gradient(rgba(11, 19, 43, 0.8), rgba(11, 19, 43, 0.8)),
+    url("imagesmusee.png");
+  background-size: cover;      
+  background-position: center
+}
+
+
+h1 {
+  margin: 1rem;
+  font-size: clamp(2.5rem, 8vw, 5rem);
+  transform: translateY(-12px);
+}
+
+.arc-title svg {
+  display: block;
+  width: min(70vw, 700px);
+  height: auto;
+  margin: 0 auto;
+  overflow: visible;
+}
+.arc-title text {
+  fill: var(--bleu-nuit);
+  font-family: inherit;
+  font-size: 130px;
+  font-weight: 115;
+   transform: translateY(20px);  
+}
+header h1 {
+  margin: 0;
+  text-align: center;
+  color: var(--jaune-lune);
+  font-size: 3rem;
+  margin: 30px 0;
+}
+
+
+.cadre-photo {
+  overflow: hidden;
+  border-radius: 0.5rem;
+}
+
+.cadre-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.galerie {
+  position: relative;
+  display: grid;
+  gap: 2.2rem;
+  width: min(800px, calc(100% - 2rem));
+  margin: -220px auto 0 auto; 
+}
+
+.rangee {
+  display: flex;
+  justify-content: center;
+  gap: 6rem;
+}
+
+.rangee:first-child {
+  justify-content: space-between;
+}
+
+.rangee:last-child {
+  justify-content: center;
+}
+
+.fiche {
+  position: relative;
+  z-index: 2;
+  flex: 0 1 155px;
+  height: 155px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 8px 6px 8px;
+  box-sizing: border-box;
+  background: radial-gradient(circle, #f6ecc9 55%, #e2cfa1 100%);
+  color: #2c1e12;
+  border: 1px solid #cbb482;
+  border-radius: 2px;
+  box-shadow: 3px 5px 10px rgba(0, 0, 0, 0.55), inset 0 0 12px rgba(139, 105, 50, 0.35);
+  text-align: center;
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
+
+.fiche:hover {
+  transform: scale(1.05);
+}
+
+.photo-fiche {
+  width: 100%;
+  height: 98px;
+  object-fit: cover;
+  border: 1px solid rgba(44, 30, 18, 0.25);
+  border-radius: 1px;
+}
+
+.fiche h2 {
+  font-size: 0.78rem;
+  margin: 4px 0 2px 0;
+}
+
+.entete-musee {
+  text-align: center;
+  margin-top: 5px;
+}
+
+.logo-img {
+  position: relative;
+  z-index: 2;
+  width: 180px;                   
+  height: auto;
+  transform: translateY(-70px);  
+  mix-blend-mode: screen;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.epingle {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 26px;
+  height: auto;
+  pointer-events: none;
+}

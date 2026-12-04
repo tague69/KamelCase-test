@@ -1,0 +1,15 @@
+/* Fondu entre les pages (Chrome, Edge, Safari récents) */
+@view-transition { navigation: auto; }
+::view-transition-old(root) { animation: sortie .25s ease both; }
+::view-transition-new(root) { animation: entree .4s ease both; }
+@keyframes sortie { to { opacity: 0; } }
+@keyframes entree { from { opacity: 0; translate: 0 12px; } }
+
+/* Apparition douce du contenu, pour tous les navigateurs */
+body > * { animation: apparait .45s ease; }
+@keyframes apparait { from { opacity: 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  @view-transition { navigation: none; }
+  body > * { animation: none; }
+}

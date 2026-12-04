@@ -1,0 +1,553 @@
+
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --creme: #f3e9d2;
+}
+
+html {
+  font-size: var(--font-scale, 100%);
+}
+
+body {
+  display: flow-root;
+  margin: 0;
+  min-height: 100vh;
+  color: var(--creme);
+  background-image: 
+    linear-gradient(rgba(11, 19, 43, 0.8), rgba(11, 19, 43, 0.8)),
+    url("imagesmusee-jules.png");
+  background-size: cover;      
+  background-position: center;  
+  background-attachment: fixed; 
+}
+
+h1 {
+  width: 100%;
+  margin: 1rem 0 0;
+  font-size: clamp(2.5rem, 8vw, 5rem);
+  transform: translateY(-12px);
+}
+
+.arc-title svg {
+  display: block;
+  width: min(90vw, 1250px);
+  height: auto;
+  margin: auto;
+  overflow: visible;
+  /* Déplace le bloc : 0px horizontalement, -50px verticalement (vers le haut) */
+  transform: translate(30px, -25px); 
+}
+
+
+.arc-title text {
+  fill: #dbb41c;
+  font-family: inherit;
+  font-size: 150px;
+  font-weight: 900;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.dyslexia-font {
+  font-family: Arial, Verdana, sans-serif;
+  letter-spacing: 0.025em;
+  line-height: 1.55;
+}
+
+.accessibility-tools {
+  position: fixed;
+  z-index: 20;
+  bottom: 1rem;
+  left: 1rem;
+  max-width: calc(100vw - 2rem);
+  color: #ffffff;
+  font-size: 0.95rem;
+}
+
+.accessibility-tools summary {
+  width: fit-content;
+  padding: 0.65rem 0.9rem;
+  border: 1px solid rgba(243, 233, 210, 0.8);
+  border-radius: 0.65rem;
+  background: rgba(11, 19, 43, 0.96);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.accessibility-tools summary:focus-visible,
+.accessibility-tools input:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 3px;
+}
+
+.accessibility-tools[open] {
+  width: min(300px, calc(100vw - 2rem));
+}
+
+.accessibility-tools__panel {
+  display: grid;
+  gap: 0.9rem;
+  margin-top: 0.5rem;
+  padding: 1rem;
+  border: 1px solid rgba(243, 233, 210, 0.8);
+  border-radius: 0.75rem;
+  background: rgba(11, 19, 43, 0.98);
+  box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.35);
+}
+
+.font-size-setting__control {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.font-size-setting__control input {
+  min-width: 0;
+  flex: 1;
+  accent-color: #dbb41c;
+}
+
+.font-size-setting__control output {
+  min-width: 3.5em;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.accessibility-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  cursor: pointer;
+}
+
+.accessibility-check input {
+  flex: 0 0 auto;
+  margin-top: 0.2rem;
+  accent-color: #dbb41c;
+}
+
+.galerie {
+  display: grid;
+  gap: 1.5rem;
+  width: min(1100px, calc(100% - 2rem));
+  margin: -1.5rem auto 0;
+}
+
+.rangee {
+  display: flex;
+  justify-content: center;
+  gap: 6rem;
+}
+
+.rangee:first-child {
+  width: calc(100% - 100px);
+  margin-left: 50px;
+  justify-content: space-between;
+}
+
+.rangee:last-child {
+  justify-content: space-between;
+  padding: 0 255px;
+}
+
+.fiche {
+  flex: 0 1 180px;
+  min-width: 0;
+  padding: 0.4rem;
+  border-radius: 0.75rem;
+  color: var(--creme);
+  background: rgba(255, 255, 255, 0.12);
+  text-align: center;
+  text-decoration: none;
+}
+
+.cadre-photo {
+  overflow: hidden;
+  border-radius: 0.5rem;
+}
+
+.cadre-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.fiche h2 {
+  margin: 0.4rem 0 0;
+  font-size: clamp(0.9rem, 1.4vw, 1.1rem);
+  line-height: 1.2;
+}
+
+.fiche:hover,
+.fiche:focus-visible {
+  background: rgba(255, 255, 255, 0.22);
+  outline: 3px solid #ffffff;
+  outline-offset: 3px;
+  transform: translateY(-4px);
+}
+
+@media (max-width: 900px) {
+  .rangee:last-child {
+    justify-content: center;
+    padding: 0;
+  }
+}
+
+@media (max-width: 700px) {
+  body {
+    background-attachment: scroll;
+  }
+
+  .arc-title svg {
+    transform: translate(0, -25px);
+  }
+
+  .rangee {
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .rangee:first-child {
+    width: auto;
+    margin-left: 0;
+  }
+
+  .rangee:first-child,
+  .rangee:last-child {
+    justify-content: center;
+    padding: 0;
+  }
+
+  .fiche {
+    flex-basis: min(42vw, 180px);
+  }
+}
+
+.page-visites {
+  display: block;
+  min-height: 100vh;
+  padding: clamp(1rem, 3vw, 2.5rem);
+  background-attachment: scroll;
+}
+
+.visites-entete,
+.visites-main {
+  width: min(1100px, 100%);
+  margin: 0 auto;
+}
+
+.retour-musee {
+  display: inline-block;
+  padding: 0.6rem 0.9rem;
+  border: 2px solid var(--creme);
+  border-radius: 0.5rem;
+  color: #ffffff;
+  background: rgba(11, 19, 43, 0.9);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.retour-musee:hover,
+.retour-musee:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 3px;
+}
+
+.visites-entete h1 {
+  width: auto;
+  margin: 1.25rem 0 0.5rem;
+  color: #dbb41c;
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  text-align: center;
+  transform: none;
+}
+
+.visites-entete > p {
+  max-width: 60ch;
+  margin: 0 auto 1.5rem;
+  color: #ffffff;
+  text-align: center;
+}
+
+.etat-chargement {
+  margin: 1rem 0;
+  color: #ffffff;
+  text-align: center;
+}
+
+.selection-json {
+  display: grid;
+  gap: 0.75rem;
+  max-width: 560px;
+  margin: 1rem auto;
+  padding: 1rem;
+  border: 1px solid rgba(243, 233, 210, 0.55);
+  border-radius: 0.75rem;
+  color: #ffffff;
+  background: rgba(11, 19, 43, 0.9);
+}
+
+.selection-json[hidden] {
+  display: none;
+}
+
+.selection-json p {
+  margin: 0;
+}
+
+.selection-json input {
+  max-width: 100%;
+  color: #ffffff;
+}
+
+.selection-json input:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 3px;
+}
+
+.salles-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  gap: 1rem;
+}
+
+.salle {
+  min-width: 0;
+  padding: 1rem;
+  border: 1px solid rgba(243, 233, 210, 0.55);
+  border-radius: 0.75rem;
+  background: rgba(11, 19, 43, 0.9);
+}
+
+.salle h2 {
+  margin: 0 0 0.4rem;
+  color: #dbb41c;
+}
+
+.intro-salle {
+  margin: 0 0 1rem;
+  color: #ffffff;
+}
+
+.oeuvres {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.oeuvre {
+  padding: 0.75rem;
+  border-left: 3px solid #dbb41c;
+  border-radius: 0.25rem;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.oeuvre p {
+  margin: 0.4rem 0 0;
+  color: #ffffff;
+}
+
+.oeuvre .annee {
+  margin: 0;
+  color: #ffe37a;
+  font-weight: 700;
+}
+
+.oeuvre h3 {
+  margin: 0.2rem 0 0;
+  color: var(--creme);
+  font-size: 1.1rem;
+}
+
+.oeuvre .anecdote {
+  color: var(--creme);
+  font-style: italic;
+}
+
+body.secret-mode {
+  --creme: #fff0fb;
+  color: #fff0fb;
+  background-color: #100822;
+  background-image:
+    radial-gradient(ellipse at 50% 110%, rgba(255, 54, 166, 0.3), transparent 25%),
+    linear-gradient(rgba(12, 8, 39, 0.72), rgba(8, 13, 37, 0.88)),
+    url("makiplays-retrowave.gif");
+}
+
+.secret-mode .arc-title text {
+  fill: #ff4fc3;
+  filter: drop-shadow(0 0 10px rgba(255, 79, 195, 0.9));
+}
+
+.secret-mode .visites-entete h1 {
+  color: #ff4fc3;
+  text-shadow: 0 0 14px rgba(255, 79, 195, 0.8);
+}
+
+.secret-mode .fiche,
+.secret-mode .salle,
+.secret-mode .oeuvre {
+  border: 1px solid rgba(0, 245, 255, 0.58);
+  background-color: rgba(17, 13, 53, 0.82);
+  box-shadow: 0 0 18px rgba(0, 245, 255, 0.16);
+}
+
+.secret-mode .fiche h2,
+.secret-mode .salle h2 {
+  color: #ff72d2;
+  text-shadow: 0 0 12px rgba(255, 79, 195, 0.7);
+}
+
+.secret-mode .fiche:hover,
+.secret-mode .fiche:focus-visible {
+  background-color: rgba(40, 20, 75, 0.94);
+  outline-color: #00f5ff;
+  box-shadow: 0 0 24px rgba(0, 245, 255, 0.48);
+}
+
+.secret-mode .retour-musee {
+  border-color: #00f5ff;
+  color: #ffffff;
+  box-shadow: 0 0 12px rgba(0, 245, 255, 0.28);
+}
+
+.secret-mode .oeuvre {
+  border-left: 3px solid #ff4fc3;
+}
+
+.secret-mode .oeuvre h3,
+.secret-mode .oeuvre .annee {
+  color: #00f5ff;
+}
+
+.secret-mode .oeuvre .anecdote {
+  color: #ffb8e9;
+}
+
+.mode-base {
+  position: fixed;
+  z-index: 10;
+  right: 1rem;
+  bottom: 1rem;
+  max-width: calc(100vw - 2rem);
+  padding: 0.75rem 1rem;
+  border: 2px solid #00f5ff;
+  border-radius: 0.75rem;
+  color: #ffffff;
+  background: #140d3e;
+  font: inherit;
+  font-weight: 700;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: 0 0 16px rgba(0, 245, 255, 0.4);
+}
+
+.mode-base[hidden] {
+  display: none;
+}
+
+.mode-base:hover,
+.mode-base:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 3px;
+  background: #28144b;
+}
+
+body.high-contrast {
+  --creme: #ffffff;
+  color: #ffffff;
+  background-color: #000000;
+  background-image: none;
+}
+
+.high-contrast .fiche,
+.high-contrast .salle,
+.high-contrast .oeuvre,
+.high-contrast .selection-json {
+  border: 2px solid #ffffff;
+  color: #ffffff;
+  background: #000000;
+  box-shadow: none;
+}
+
+.high-contrast .fiche h2,
+.high-contrast .visites-entete h1,
+.high-contrast .salle h2,
+.high-contrast .oeuvre .annee {
+  color: #ffff00;
+  text-shadow: none;
+}
+
+.high-contrast .oeuvre h3,
+.high-contrast .retour-musee {
+  color: #00ffff;
+}
+
+.high-contrast .oeuvre p,
+.high-contrast .intro-salle,
+.high-contrast .visites-entete > p,
+.high-contrast .etat-chargement {
+  color: #ffffff;
+}
+
+.high-contrast .oeuvre .anecdote {
+  color: #ffffff;
+}
+
+.high-contrast .fiche:hover,
+.high-contrast .fiche:focus-visible,
+.high-contrast .retour-musee:hover,
+.high-contrast .retour-musee:focus-visible {
+  outline-color: #ffff00;
+  background: #000000;
+  box-shadow: none;
+}
+
+.high-contrast .arc-title text {
+  fill: #ffff00;
+  filter: none;
+}
+
+.high-contrast .retour-musee {
+  border-color: #00ffff;
+  background: #000000;
+}
+
+.high-contrast .mode-base,
+.high-contrast .accessibility-tools summary,
+.high-contrast .accessibility-tools__panel {
+  border-color: #ffffff;
+  color: #ffffff;
+  background: #000000;
+  box-shadow: none;
+}
+
+.high-contrast .accessibility-tools input,
+.high-contrast .mode-base {
+  accent-color: #ffff00;
+}
+
+@media (max-width: 700px) {
+  .page-visites {
+    padding: 1rem;
+  }
+
+  .salles-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mode-base {
+    bottom: 4.5rem;
+  }
+}

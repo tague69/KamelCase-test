@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta name="robots" content="noindex">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kamel Museum</title>
+  <link rel="stylesheet" href="./affichage.css">
+  <script src="./vice-city.js" defer></script>
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/transitions.css">
+</head>
+<body>
+  <button id="mode-base" class="mode-base" type="button" hidden>
+    Revenir aux couleurs de base
+  </button>
+  <details class="accessibility-tools">
+    <summary>Accessibilité</summary>
+    <div class="accessibility-tools__panel">
+      <div class="font-size-setting">
+        <label for="font-size">Taille du texte</label>
+        <div class="font-size-setting__control">
+          <input id="font-size" type="range" min="80" max="180" step="10" value="100" aria-describedby="font-size-value">
+          <output id="font-size-value" for="font-size" aria-live="polite">100%</output>
+        </div>
+      </div>
+      <label class="accessibility-check">
+        <input id="dyslexia-font" type="checkbox">
+        Police dyslexie (police système lisible)
+      </label>
+      <label class="accessibility-check">
+        <input id="high-contrast" type="checkbox">
+        Contraste élevé
+      </label>
+    </div>
+  </details>
+   <h1 class="arc-title">
+    <span class="visually-hidden">KamelMuseum</span>
+    <svg aria-hidden="true" focusable="false" viewBox="0 0 1000 360">
+      <defs>
+        <path id="title-arc" d="M -100 380 Q 500 20 1100 380" />
+      </defs>
+      <text textLength="1000" lengthAdjust="spacingAndGlyphs">
+        <textPath href="#title-arc" startOffset="50%" text-anchor="middle">KamelMuseum</textPath>
+      </text>
+    </svg>
+  </h1>
+
+  <p><a href="index.html">Retour au musée</a></p>
+  <main>
+    <nav class="galerie" aria-label="Explorer le musée">
+      <div class="rangee">
+        <a href="visites.html" class="fiche" aria-labelledby="titre-visites">
+          <div class="cadre-photo">
+            <img src="visiteguidee.jpeg" alt="Visites guidées">
+          </div>
+          <h2 id="titre-visites">Visites guidées</h2>
+        </a>
+
+        <a href="#salles" class="fiche" aria-labelledby="titre-salles">
+          <div class="cadre-photo">
+            <img src="sallethematique.jpeg" alt="Salles thématiques">
+          </div>
+          <h2 id="titre-salles">Salles thématiques</h2>
+        </a>
+
+        <a href="#insolites" class="fiche" aria-labelledby="titre-insolites">
+          <div class="cadre-photo">
+            <img src="collectioninsollite.jpeg" alt="Collections insolites">
+          </div>
+          <h2 id="titre-insolites">Collections insolites</h2>
+        </a>
+      </div>
+
+      <div class="rangee">
+        <a href="#permanentes" class="fiche" aria-labelledby="titre-permanentes">
+          <div class="cadre-photo">
+            <img src="expopermanente.jpeg" alt="Expositions permanentes">
+          </div>
+          <h2 id="titre-permanentes">Expositions permanentes</h2>
+        </a>
+
+        <a href="#ephemeres" class="fiche" aria-labelledby="titre-ephemeres">
+          <div class="cadre-photo">
+            <img src="expoephemere.jpeg" alt="Expositions éphémères">
+          </div>
+          <h2 id="titre-ephemeres">Expositions éphémères</h2>
+        </a>
+      </div>
+    </nav>
+  </main>
+</body>
+</html>

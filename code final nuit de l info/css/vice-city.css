@@ -1,0 +1,19 @@
+/* Mode secret Vice City sur les pages qui n'utilisent pas affichage.css */
+body.secret-mode {
+  --nuit2: rgba(17, 13, 53, .86); --lune: #ff4fc3; --texte: #fff0fb; --lien: #00f5ff; --creme: #fff0fb;
+  min-height: 100vh;
+  text-align: center;
+  color: #fff0fb;
+  background: radial-gradient(ellipse at 50% 110%, rgba(255, 54, 166, .3), transparent 25%),
+              linear-gradient(rgba(12, 8, 39, .72), rgba(8, 13, 37, .88)),
+              url("../makiplays-retrowave.gif") center / cover fixed #100822;
+}
+body.secret-mode :is(h1, h2, h1 a, header h1) { color: #ff72d2; text-shadow: 0 0 12px rgba(255, 79, 195, .7); }
+body.secret-mode :is(h3, .annee, summary) { color: #00f5ff; }
+body.secret-mode a:not(.fiche):not([aria-current]) { color: #00f5ff; }
+body.secret-mode :is(.oeuvre, .vitrine, .fiche, .frise-periode, .question) { background: rgba(17, 13, 53, .86); color: #fff0fb; border: 1px solid rgba(0, 245, 255, .58); box-shadow: 0 0 18px rgba(0, 245, 255, .16); }
+body.secret-mode .fiche h2 { color: #ff72d2; }
+body.secret-mode button { background: #ff4fc3; color: #140d3e; }
+
+body .mode-base { position: fixed; z-index: 10; right: 1rem; bottom: 1rem; padding: .75rem 1rem; border: 2px solid #00f5ff; border-radius: .75rem; background: #140d3e; color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+body .mode-base[hidden] { display: none; }

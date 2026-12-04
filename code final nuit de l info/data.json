@@ -1,0 +1,25 @@
+{
+"rooms":[
+{"id":"climat","name":"Climat et énergie","icon":"","intro":"Comment l'humanité a arrêté de brûler sa maison."},
+{"id":"sante","name":"Santé","icon":"","intro":"Vivre mieux, pas seulement plus longtemps."},
+{"id":"espace","name":"Espace","icon":"","intro":"Regarder vers la Lune sans quitter la Terre des yeux."},
+{"id":"ia","name":"IA et société","icon":"","intro":"Des machines qui aident, sous contrôle humain."},
+{"id":"quotidien","name":"Vie quotidienne","icon":"","intro":"Les petites révolutions du matin au soir."}
+],
+"works":[
+{"id":"w1","room":"climat","year":2031,"title":"Le Réseau Soleil de Quartier","text":"Chaque toit partage son électricité avec le voisinage grâce à un réseau local et gratuit.","anecdote":"Le premier quartier à l'adopter a tenu une fête nationale pour son premier jour sans facture."},
+{"id":"w2","room":"climat","year":2038,"title":"Les Forêts Express","text":"Des micro-forêts plantées en 3 mois sur d'anciens parkings, suivies par drones.","anecdote":"Un parking de supermarché est devenu la première forêt à accueillir un hibou."},
+{"id":"w3","room":"climat","year":2044,"title":"L'Eau Rendue","text":"Un procédé de recyclage domestique qui rend l'eau de douche aussi pure qu'une source.","anecdote":"Les inventeurs l'ont testé en buvant le premier verre devant les caméras."},
+{"id":"w4","room":"sante","year":2029,"title":"Le Patch Diagnostic","text":"Un pansement connecté qui détecte une infection avant les premiers symptômes.","anecdote":"Il a été imaginé par une infirmière lors d'une garde de nuit."},
+{"id":"w5","room":"sante","year":2036,"title":"Le Vaccin Universel Grippe","text":"Une seule injection protège de toutes les souches pour dix ans.","anecdote":"Découvert par hasard après la panne d'un réfrigérateur de laboratoire."},
+{"id":"w6","room":"sante","year":2042,"title":"La Main de Lumière","text":"Une prothèse reliée au système nerveux qui rend le sens du toucher.","anecdote":"Sa première utilisatrice a reconnu une peluche d'enfance les yeux fermés."},
+{"id":"w7","room":"espace","year":2033,"title":"La Base Lunaire Ouverte","text":"Une station internationale où chercheurs et lycéens suivent des expériences en direct.","anecdote":"Son premier cours de maths a été donné en apesanteur partielle."},
+{"id":"w8","room":"espace","year":2040,"title":"Le Nettoyeur d'Orbite","text":"Une flotte de satellites qui récupère les débris pour les recycler en pièces neuves.","anecdote":"Le premier débris récupéré était un gant perdu en 1965."},
+{"id":"w9","room":"espace","year":2045,"title":"Le Télescope Citoyen","text":"Un réseau de petits télescopes domestiques qui cartographie le ciel collectivement.","anecdote":"Une classe de CM2 a repéré une comète avant les observatoires."},
+{"id":"w10","room":"ia","year":2030,"title":"La Charte de l'IA Transparente","text":"Toute IA doit expliquer ses décisions en langage simple et tracer ses sources.","anecdote":"La première IA contrôlée a répondu : « Je ne sais pas », et c'était la bonne réponse."},
+{"id":"w11","room":"ia","year":2037,"title":"L'Interprète de Poche","text":"Un traducteur oral instantané qui conserve l'accent et l'humour de l'interlocuteur.","anecdote":"Il a permis à deux grands-mères de se parler pour la première fois après 40 ans de voisinage."},
+{"id":"w12","room":"ia","year":2043,"title":"Le Conseil des Citoyens Augmentés","text":"Des assemblées locales où chacun peut débattre avec l'aide d'un assistant neutre.","anecdote":"Le premier budget voté ainsi a financé un banc… et un lac."},
+{"id":"w13","room":"quotidien","year":2028,"title":"Le Frigo Anti-Gaspi","text":"Un frigo qui propose des recettes et prévient les voisins des surplus.","anecdote":"Il a inventé la recette « soupe du mardi » que personne ne regrette."},
+{"id":"w14","room":"quotidien","year":2035,"title":"La Semaine de Quatre Jours Numérique","text":"Des outils qui automatisent le travail répétitif pour libérer du temps.","anecdote":"Le vendredi libre a fait grimper les inscriptions en clubs de théâtre de 300 %."},
+{"id":"w15","room":"quotidien","year":2046,"title":"La Rue Partagée","text":"Les rues rendues aux piétons, aux jardins et aux jeux, avec des navettes silencieuses.","anecdote":"La première partie de marelle géante a duré trois jours."}
+]}
